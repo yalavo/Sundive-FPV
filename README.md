@@ -1,3 +1,5 @@
+![Sundive FPV — Flight Simulator for Mac](Sundive-FPV.jpg)
+
 # Sundive FPV
 
 In 2009 I photographed the sandstone arches of southern Utah. Seventeen years later, I wanted to see what was on the other side of the frame. I used GPT-6.3 Astra Ultra to turn those photos into a flight simulator for Apple Silicon Macs.
